@@ -1,0 +1,19 @@
+{
+  "arch": "linux-amd64",
+  "compression": "upx",
+  "file": "mihomo",
+  "original_sha256": "183f7f842cd7cd5d545e663c83dfa40af50dd82ed1984670157297ad1f3aa6d4",
+  "original_size": 61997182,
+  "profile": "best",
+  "schema": 1,
+  "sha256": "ed2309d10b1d30b8b847bb948d56dbbe9cf92b305c99c6ac634572c03e4d80e7",
+  "size": 15943672,
+  "source": {
+    "name": "mihomo-linux-amd64-v1-v1.19.35.gz",
+    "sha256": "9380a643f794c115f4ac25ee6a78267e88992290222dea2b3e3523ae5e622ccb",
+    "size": 22782307,
+    "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.35/mihomo-linux-amd64-v1-v1.19.35.gz"
+  },
+  "upx": "upx 5.3.1",
+  "version": "v1.19.35"
+}

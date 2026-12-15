@@ -1,0 +1,19 @@
+{
+  "arch": "darwin-amd64",
+  "compression": "gzip",
+  "file": "mihomo.gz",
+  "original_sha256": "4b60d500df44067371a76365a9d1538640274d8f39322b5d4a077604ea182aca",
+  "original_size": 60890144,
+  "profile": "upstream",
+  "schema": 1,
+  "sha256": "567882f7d0d037947046a572c5c89e647f9e1fb4d66274f6ecb3d31e880acc4d",
+  "size": 22234895,
+  "source": {
+    "name": "mihomo-darwin-amd64-v1-v1.19.35.gz",
+    "sha256": "567882f7d0d037947046a572c5c89e647f9e1fb4d66274f6ecb3d31e880acc4d",
+    "size": 22234895,
+    "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.35/mihomo-darwin-amd64-v1-v1.19.35.gz"
+  },
+  "upx": null,
+  "version": "v1.19.35"
+}

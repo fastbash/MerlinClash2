@@ -1,0 +1,19 @@
+{
+  "arch": "windows-arm64",
+  "compression": "upx",
+  "file": "mihomo.exe",
+  "original_sha256": "3e673a3fe151bc27648a04a48067512fc51cf2995703869d4d0ce4045b9a4d16",
+  "original_size": 55825920,
+  "profile": "best",
+  "schema": 1,
+  "sha256": "90a4ef32c122e7af1516257f52b7fb92c31ae799655aa2cb96a55d3635bfd6f3",
+  "size": 12838400,
+  "source": {
+    "name": "mihomo-windows-arm64-v1.19.35.zip",
+    "sha256": "1c97ca17a867bad9a5052cb3a3e2773c7ae6da814acb662c6047549ed7c243d2",
+    "size": 20084978,
+    "url": "https://github.com/MetaCubeX/mihomo/releases/download/v1.19.35/mihomo-windows-arm64-v1.19.35.zip"
+  },
+  "upx": "upx 5.3.1",
+  "version": "v1.19.35"
+}
